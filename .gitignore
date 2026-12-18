@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/**
+venv/**
+.ENV/**
+.venv/
+
+# Runtime artifacts
+.http_server.pid
+exports/**
+
+# Cursor project-local config (skills live in ~/.cursor/skills/)
+.cursor/
+
+# Data directories (keep .gitkeep)
+data/chroma_db/**
+!data/chroma_db/.gitkeep
+backups/**
+!backups/.gitkeep
+!data/backups/.gitkeep
+logs/**
+!logs/.gitkeep
+!data/logs/.gitkeep
+models/**
+!models/.gitkeep
+!data/models/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# pytest
+.pytest_cache/
+
+# Agent-farm / codev artifacts
+.agent-farm/**
+.consult/**
+.builders/**
+codev/.update-hashes.json

@@ -1,0 +1,19 @@
+services:
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: agent-memory-chromadb
+    ports:
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - ../data/chroma_db:/data
+    environment:
+      ANONYMIZED_TELEMETRY: "False"
+      ALLOW_RESET: "True"
+    restart: unless-stopped
+    networks:
+      - agent-memory-net
+
+networks:
+  agent-memory-net:
+    driver: bridge
+    internal: false
